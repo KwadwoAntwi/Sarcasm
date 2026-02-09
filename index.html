@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Important Valentine Question</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="bg-hearts" aria-hidden="true"></div>
+
+  <main class="card" role="main">
+    <div class="badge">🚨 Extremely Serious Question 🚨</div>
+
+    <h1 id="title">Will you be my Valentine?</h1>
+    <p id="subtitle" class="subtitle">
+      Choose wisely. Your options are “Yes” and “Yes (I dare you to select No).”
+    </p>
+
+    <div id="playArea" class="play-area">
+      <button id="yesBtn" class="btn btn-yes">Yes 💘</button>
+
+      <!-- The “No” button exists but is… uncooperative -->
+      <button
+        id="noBtn"
+        class="btn btn-no"
+        type="button"
+        tabindex="-1"
+        aria-label="No (not really an option)"
+      >
+        No 🙃
+      </button>
+    </div>
+
+    <p id="taunt" class="taunt" aria-live="polite"></p>
+
+    <div id="success" class="success hidden" aria-live="polite">
+      <h2>Correct answer detected ✅</h2>
+      <p>
+        Congratulations. You have chosen the only acceptable option.
+        <br />
+        Now come collect your prize (me).
+      </p>
+      <div class="success-actions">
+        <a class="btn btn-link" href="mailto:?subject=Valentine%20Answer&body=Yes%20💘">
+          Send proof of “Yes”
+        </a>
+        <button id="restartBtn" class="btn btn-soft">Restart the interrogation</button>
+      </div>
+    </div>
+  </main>
+
+  <canvas id="confettiCanvas" class="confetti" aria-hidden="true"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
